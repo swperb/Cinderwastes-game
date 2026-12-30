@@ -1,6 +1,6 @@
 # Cinderwastes
 
-A grim extraction roguelike, seen from above, in early playtest. Fight through a wasteland of ash and lava, grow stronger as you kill, and get out with your loot before the waves get you.
+A grim extraction roguelike in early playtest, seen from behind your hero's shoulder. Fight through a wasteland of ash and lava, grow stronger as you kill, and get out with your loot if you can. The next way out is far.
 
 | | |
 |---|---|
